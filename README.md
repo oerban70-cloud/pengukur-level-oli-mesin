@@ -5,7 +5,7 @@ baru ketahuan setelah bunyi kasar — dan saat itu kerusakannya sudah
 terjadi. Alat ini membaca level oli dari luar tangki, tanpa membuka
 tutup dan tanpa mencelupkan apa pun ke dalam oli.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/gTCdpvdYGuI
 
 ## Angka yang dipakai alat ini
 
